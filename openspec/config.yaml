@@ -1,0 +1,30 @@
+schema: spec-driven
+
+context: |
+  Proyecto: proyecto-base-agentes-langgraph
+  Idioma: Español
+  Dominio: Plantilla base de agentes LangGraph para que otros equipos la copien.
+  Stack: documentado en docs/stack.md
+  Arquitectura: documentada en docs/architecture.md
+  Flujo de despliegue: documentado en docs/deployment.md
+
+rules:
+  proposal:
+    - Mantén la propuesta por debajo de 500 palabras salvo que el cambio sea inusualmente amplio.
+    - Cubre solo el porqué, qué cambia, alcance, no-objetivos, capacidades e impacto.
+    - Lleva las decisiones de implementación y el detalle a nivel de archivo a design.md.
+
+  specs:
+    - Trata las specs como el contrato de comportamiento, no como un plan de implementación.
+    - Incluye solo comportamiento observable, resultados para el usuario y contratos externos.
+    - Excluye estructura de código, rutas de archivos, componentes, comandos y decisiones de arquitectura.
+
+  design:
+    - Mantén las secciones de diseño concisas y orientadas a decisiones.
+    - Incluye archivos, rutas, assets, dependencias o integraciones concretas solo cuando aclaren la implementación.
+    - No repitas la motivación de la propuesta ni los requisitos de las specs.
+
+  tasks:
+    - Escribe cada tarea como un entregable concreto.
+    - Incluye tareas de validación para el comportamiento que cambia.
+    - Evita reformular la propuesta, specs o diseño en el texto de la tarea.
